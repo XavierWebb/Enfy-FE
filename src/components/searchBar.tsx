@@ -11,11 +11,11 @@ import { useLocation, useNavigate } from "react-router"
 const StyledBar = styled.input`
     background-color: #D9D9D9;
     border: 0;
-    padding: 0.5rem;
-    border-radius: 0.75rem;
+    padding: 0.25rem;
+    border-radius: 0.5rem;
     font-size: 1.25rem;
     font-weight: 600;
-    width: 35rem;
+    width: 100%;
 
     @media(max-width: 768px){
         width: 100%;

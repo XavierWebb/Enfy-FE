@@ -4,8 +4,8 @@ export const PageDivisor = styled.div<{ $visible: boolean }>`
     margin-top: 3rem;
     display: flex;
     flex-direction: column;
-    margin-left: 10rem;
-    margin-right: 10rem;
+    margin-left: 20rem;
+    margin-right: 20rem;
     align-items: center;
     gap: 1rem;
 
@@ -32,8 +32,8 @@ export const PageDivisorTwo = styled.div<{$visible: boolean}>`
     margin-top: 3rem;
     display: flex;
     flex-direction: column;
-    margin-left: 10rem;
-    margin-right: 10rem;
+    margin-left: 20rem;
+    margin-right: 20rem;
     gap: 1rem;
     
     & > * {
