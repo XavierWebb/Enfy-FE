@@ -89,3 +89,22 @@ export const fetchRecommendedEvents = createAsyncThunk(
         }
     }
 )
+
+export const fetchEventsByType = createAsyncThunk(
+    '/api/events/fetchEventsByType',
+    async (eventType: string, { rejectWithValue }) => {
+        try {
+            const response = await axios.get(`${import.meta.env.VITE_BE_URL}/api/events/fetchEventsByType/${eventType}`,{
+                withCredentials: true
+            });
+
+            return response.data;
+        } catch (error) {
+            if (axios.isAxiosError(error) && error.response) {
+                return rejectWithValue(`Error: ${error.response.data.detail}`)
+            }
+
+            rejectWithValue('Unexpected Error')
+        }
+    }
+)
