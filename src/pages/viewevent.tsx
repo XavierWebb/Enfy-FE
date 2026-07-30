@@ -37,7 +37,7 @@ export const ViewEvent = () => {
             <NavBar />
             <PageDivisorTwo ref={ref} $visible={visible}>
                 <Tittle_One>{eventInfo.name}</Tittle_One>
-
+                <Text_One><strong>{t('viewEvent.ubication')}{eventInfo.ubication}</strong></Text_One>
                 <Text_One><strong>{t('viewEvent.eventDay')}{formatUTCDate(eventInfo.eventDate)}</strong></Text_One>
                 <Text_One><strong>{t('viewEvent.price')}{eventInfo.price}$ USD</strong></Text_One>
                 <Text_One><strong>{t('viewEvent.description')}</strong></Text_One>

@@ -10,7 +10,7 @@ interface TextProps {
 export const Styled_Tittle_One = styled.h1<{Mode: 'dark' | 'light'}>`
     color: ${({Mode}) => Mode === 'light' ? 'black' : 'white'};
     font-family: 'Jost', sans-serif;
-    font-size: 2.5rem;
+    font-size: 1.8rem;
     font-weight: 800;
 
     @media(max-width: 768px){
@@ -21,7 +21,7 @@ export const Styled_Tittle_One = styled.h1<{Mode: 'dark' | 'light'}>`
 export const Styled_Tittle_Two = styled.h1<{Mode: 'dark' | 'light'}>`
     color: ${({Mode}) => Mode === 'light' ? 'black' : 'white'};
     font-family: 'Jost', sans-serif;
-    font-size: 2rem;
+    font-size: 1.5rem;
     font-weight: 800;
     @media(max-width: 768px){
         font-size: 1.5rem;
@@ -31,14 +31,14 @@ export const Styled_Tittle_Two = styled.h1<{Mode: 'dark' | 'light'}>`
 export const Styled_Text_One = styled.p<{Mode: 'dark' | 'light'}>`
     color: ${({Mode}) => Mode === 'light' ? 'black' : 'white'};
     font-family: 'Jost', sans-serif;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     margin: 0;
 `
 
 export const Styled_Text_Two = styled.p<{Mode: 'dark' | 'light'}>`
     color: ${({Mode}) => Mode === 'light' ? 'black' : 'white'};
     font-family: 'Jost', sans-serif;
-    font-size: 1.25rem;
+    font-size: 1rem;
     margin: 0;
 `
 
@@ -92,7 +92,7 @@ export const Tittle_Two = ({
 
 export const ErrorText = styled.p`
     font-family: 'Jost', sans-serif;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     margin: 0;
     color: red;
 `

@@ -40,6 +40,8 @@ i18n.use(initReactI18next).init({
 
                 home: {
                     recommended: 'Recommended:',
+                    eventType: 'Events Of: ',
+                    notEventType: `We couldn't find events of type: `,
                     notRecommended: `[ We couldn't find an event that was of interest to you ]`,
                     bam: 'Your company needs to create an event? Apply and get the authorization for create an event on our website.',
                     businessAplication: 'Business Acount Aplication',
@@ -65,6 +67,7 @@ i18n.use(initReactI18next).init({
                 viewEvent: {
                     eventDay: 'Event Day: ',
                     price: 'Entry Price: ',
+                    ubication: 'Ubication: ',
                     description: 'Description: ',
                     youAreTheOwner: `- - -[ You are the owner of this event ]- - -`,
                     buyTicket: 'Buy Ticket',
@@ -125,6 +128,8 @@ i18n.use(initReactI18next).init({
 
                 home: {
                     recommended: 'Recomendado:',
+                    eventType: 'Eventos de: ',
+                    notEventType: `No pudimos encontrar eventos de: `,
                     notRecommended: `[ No pudimos encontrar un evento de tu interes ]`,
                     bam: 'Tu empresa necesita crear eventos? aplica y obten permiso para crear eventos en nuestro sitio web',
                     businessAplication: 'Aplicacion para Empresas',
@@ -150,6 +155,7 @@ i18n.use(initReactI18next).init({
                 viewEvent: {
                     eventDay: 'Dia del evento: ',
                     price: 'Precio de la entrada: ',
+                    ubication: 'Ubicacion: ',
                     description: 'Descripcion: ',
                     youAreTheOwner: `- - -[ Eres el propietario del evento ]- - -`,
                     buyTicket: 'Comprar entrada',
@@ -209,6 +215,8 @@ i18n.use(initReactI18next).init({
 
                 home: {
                     recommended: 'Empfohlen:',
+                    eventType: 'Ereignisse von: ',
+                    notEventType: `Wir konnten keine Veranstaltungen finden: `,
                     notRecommended: `[ Wir konnten kein Event finden, das für Sie interessant ist ]`,
                     bam: 'Möchte Ihr Unternehmen ein Event erstellen? Bewerben Sie sich und erhalten Sie die Genehmigung, Events auf unserer Website zu erstellen.',
                     businessAplication: 'Bewerbung für ein Geschäftskonto',
@@ -235,6 +243,7 @@ i18n.use(initReactI18next).init({
                 viewEvent: {
                     eventDay: 'Eventdatum: ',
                     price: 'Eintrittspreis: ',
+                    ubication: 'Standort: ',
                     description: 'Beschreibung: ',
                     youAreTheOwner: `- - -[ Sie sind der Besitzer dieses Events ]- - -`,
                     buyTicket: 'Ticket kaufen',
@@ -295,6 +304,8 @@ i18n.use(initReactI18next).init({
 
                 home: {
                     recommended: 'موصى به:',
+                    eventType: 'الأحداث: ',
+                    notEventType: `لم نتمكن من العثور على أحداث من النوع:: `,
                     notRecommended: `[ لم نتمكن من العثور على حدث يهمك ]`,
                     bam: 'هل ترغب شركتك في إنشاء حدث؟ قدم طلبك واحصل على إذن لإنشاء حدث على موقعنا.',
                     businessAplication: 'طلب حساب تجاري',
@@ -321,6 +332,7 @@ i18n.use(initReactI18next).init({
                 viewEvent: {
                     eventDay: 'تاريخ الحدث: ',
                     price: 'سعر الدخول: ',
+                    ubication: 'موقع: ',
                     description: 'الوصف: ',
                     youAreTheOwner: `- - -[ أنت مالك هذا الحدث ]- - -`,
                     buyTicket: 'شراء تذكرة',
@@ -380,6 +392,8 @@ i18n.use(initReactI18next).init({
 
                 home: {
                     recommended: 'Рекомендуем:',
+                    eventType: 'События: ',
+                    notEventType: `Нам не удалось найти события типа: `,
                     notRecommended: `[ Нам не удалось найти мероприятия, которые могут вас заинтересовать ]`,
                     bam: 'Ваша компания хочет создать мероприятие? Подайте заявку и получите разрешение на создание мероприятий на нашем сайте.',
                     businessAplication: 'Заявка на бизнес-аккаунт',
@@ -407,6 +421,7 @@ i18n.use(initReactI18next).init({
                     eventDay: 'Дата мероприятия: ',
                     price: 'Цена билета: ',
                     description: 'Описание: ',
+                    ubication: 'Расположение: ',
                     youAreTheOwner: `- - -[ Вы являетесь владельцем этого мероприятия ]- - -`,
                     buyTicket: 'Купить билет',
                     buyAnotherTicket: 'Купить еще один билет',

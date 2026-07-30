@@ -10,6 +10,7 @@ import { Logout } from "../requests/userRequests"
 import { unwrapResult } from "@reduxjs/toolkit"
 import { toast } from "react-toastify"
 import { useTranslation } from "react-i18next"
+import { palette } from "../common/styles"
 
 const DropDownMenu = styled.div<{Mode: 'light' | 'dark'}>`
     position: absolute;
@@ -19,9 +20,9 @@ const DropDownMenu = styled.div<{Mode: 'light' | 'dark'}>`
     flex-direction: column;
     gap: 0.25rem;
 
-    border: ${({Mode}) => Mode === 'light' ? '#282828': 'white'} 0.1rem solid;
-    background-color: ${({Mode}) => Mode === 'light' ? 'white': '#131313'};
-    border-radius: 0.15rem;
+    border: ${({Mode}) => Mode === 'light' ? '#000000': palette.dark_background_border} 0.1rem solid;
+    background-color: ${({Mode}) => Mode === 'light' ? 'white': palette.dark_background};
+    border-radius: 0.5rem;
 `
 
 export const ProfileDropDown = () => {

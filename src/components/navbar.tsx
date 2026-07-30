@@ -11,12 +11,12 @@ import { disableModal, enableModal } from "../redux/modalsSlice"
 import { LanguagesDrop } from "./languages"
 
 const StyledNavbar = styled.div<{Mode: 'light' | 'dark'}>`
-    background-color: ${({Mode}) => Mode === 'light' ? '#ffffff' : '#000000'};
+    background-color: ${({Mode}) => Mode === 'light' ? '#ffffff' : '#040406'};
     position: relative;
     display: flex;
     align-items: center;
-    width: 100%;
     gap: 1rem;
+    padding: 0rem 4rem;
 
     @media(max-width: 768px){
         gap: 0.1rem;
@@ -31,8 +31,8 @@ const ProfilePicture = styled.img`
     object-position: center;
     border-radius: 100%;
     border: white 2px solid;
-    height: 4rem;
-    width: 4rem;
+    height: 2.5rem;
+    width: 2.5rem;
 `
 
 const RightContainer = styled.div`

@@ -4,6 +4,7 @@ import type React from "react"
 import { useSelector } from "react-redux"
 import type { RootState } from "../redux/store"
 import { useObserver } from "../common/observer"
+import { palette } from "../common/styles"
 
 interface ModalProps {
     children: React.ReactNode,
@@ -14,13 +15,13 @@ const StyledModal = styled.div<{Mode: 'dark' | 'light', $visible: boolean}>`
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: ${({Mode}) => Mode === 'light' ? 'white' : '#131313'};
+    background-color: ${({Mode}) => Mode === 'light' ? 'white' : palette.dark_background};
     border: 1px ${({Mode}) => Mode === 'light' ? 'black' : 'transparent'} solid;
-    padding: 2rem 6rem;
+    padding: 1rem 3rem;
     border-radius: 1rem;
     z-index: 3;
-    max-width: 35%;
-    width: 35%;
+    max-width: 30%;
+    width: 30%;
     max-height: 90%;
     gap: 0.4rem;
     justify-content: center;

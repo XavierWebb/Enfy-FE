@@ -5,18 +5,19 @@ import { Button } from "./button"
 import { useTranslation } from "react-i18next"
 import { useAppDispatch } from "../redux/hooks"
 import { changeLanguageRedux } from "../redux/usersSlice"
+import { palette } from "../common/styles"
 
 const DropDownMenu = styled.div<{Mode: 'light' | 'dark'}>`
     position: absolute;
     top: 100%;
-    right: 6.5%;
+    right: 10%;
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
 
-    border: ${({Mode}) => Mode === 'light' ? '#282828': 'white'} 0.1rem solid;
-    background-color: ${({Mode}) => Mode === 'light' ? 'white': '#131313'};
-    border-radius: 0.15rem;
+    border: ${({Mode}) => Mode === 'light' ? '#0000': palette.dark_background_border} 0.1rem solid;
+    background-color: ${({Mode}) => Mode === 'light' ? 'white': palette.dark_background};
+    border-radius: 0.5rem;
 
     @media(max-width: 768px){
         right: 50%;

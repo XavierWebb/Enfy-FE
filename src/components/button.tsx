@@ -15,20 +15,20 @@ interface ButtonProps {
 const variantMapper = {
     primary: {
         dark: {
-            backgroundColor: palette.green,
+            backgroundColor: palette.blue,
             disabledBackgroundColor: palette.gray,
-            hoverColor: palette.light_green,
+            hoverColor: palette.light_blue,
             textColor: 'white',
             disabledTextColor: palette.light_gray,
             hoverTextColor: 'white',
         },
         light: {
-            backgroundColor: palette.light_green,
+            backgroundColor: palette.light_blue,
             textColor: 'white',
             disabledTextColor: '',
-            hoverColor: palette.green,
+            hoverColor: palette.blue,
             hoverTextColor: 'white',
-            disabledBackgroundColor: palette.green,
+            disabledBackgroundColor: palette.blue,
         }
     },
     secondary: {
@@ -74,11 +74,11 @@ const variantMapper = {
 const StyledButton = styled.button<{ variant: 'primary' | 'secondary' | 'third', disabled: boolean, Mode: 'dark' | 'light' }>`
     border: 0;
     background-color: ${({ variant, disabled, Mode }) => disabled ? variantMapper[variant][Mode].disabledBackgroundColor : variantMapper[variant][Mode].backgroundColor};
-    padding: 0.75rem 2rem;
+    padding: 0.25rem 1.75rem;
     text-align: center;
     color: ${({ variant, disabled, Mode }) => disabled ? variantMapper[variant][Mode].disabledTextColor : variantMapper[variant][Mode].textColor};
     font-family: 'Jost', sans-serif;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-weight: 700;
     margin: 1rem;
     border-radius: 0.75rem;
